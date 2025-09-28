@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+    </head>
+    <body></body>
+</html>
+
+<nav>
+    <a href="index.html">Order Coffee</a>
+    <a href="menu.html">Menu</a>
+    <a href="thankyou.html">Thank You</a>
+</nav>
+
+<h1>Welcome to Ameer's Coffee Shop!</h1>
+<p>Please select an item from our inventory below.</p>
+<p><em>Be sure to fill out each form in full.</em></p>
+
+<form action="thankyou.html" method="get">
+    NAME INPUT
+    <label for="name">Your Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+    
+    Coffee Flavors!
+    <p>Select your coffee(s):</p>
+    <input type="Checkbox" id="Mocha" name="Coffee" value="Mocha">
+    <label for="Mocha">Mocha - $3.99</label><br>
+    
+    <input type="Checkbox" id="Espresso" name="Coffee" value="Espresso">
+    <label for="Espresso">Espresso - $4.99</label><br>
+    
+    <input type="Checkbox" id="Hazelnut" name="Coffee" value="Hazelnut">
+    <label for="Hazelnut">Hazelnut - $4.99</label><br>
+    
+    <input type="Checkbox" id="Vanilla" name="Coffee" value="Vanilla">
+    <label for="Vanilla">Vanilla - $3.99</label><br><br>
+    
+    Payment Types.
+    <p>Select payment method:</p>
+    <input type="Radio" id="Visa" name="Payment" value="Visa" required>
+    <label for="Visa">Visa</label><br>
+    
+    <input type="Radio" id="Mastercard" name="Payment" value="Mastercard" required>
+    <label for="Mastercard">Mastercard</label><br>
+    
+    <input type="Radio" id="Discover" name="Payment" value="Discover" required>
+    <label for="Discover">Discover</label><br><br>
+    
+    Options:
+    <input type="Reset" value="Reset">
+    <input type="Submit" value="Submit">
+</form>
+
+<img src="images/coffe1.jpg" alt="Cup of coffee" title="Coffee Image 1" width="300" height="200">
